@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yomna Khatab — UI/UX Designer</title>
+<meta name="description" content="Yomna Khatab — UI/UX Designer portfolio. Crafting intuitive, user-centered digital experiences.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- AOS Animation -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div class="loader" id="loader">
+  <div class="loader-mark">
+    <span>Y</span><span>K</span>
+  </div>
+  <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+</div>
+
+<!-- ================= CUSTOM CURSOR / PROGRESS ================= -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="nav-logo">Yomna<span class="dot">.</span></a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-section="home">Home</a>
+      <a href="#about" class="nav-link" data-section="about">About</a>
+      <a href="#education" class="nav-link" data-section="education">Education</a>
+      <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+      <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      <a href="#services" class="nav-link" data-section="services">Services</a>
+      <a href="#achievements" class="nav-link" data-section="achievements">Achievements</a>
+      <a href="#testimonials" class="nav-link" data-section="testimonials">Testimonials</a>
+      <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="btn btn-primary btn-sm nav-cta">Let's Talk</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <canvas id="heroCanvas"></canvas>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="container hero-container">
+      <div class="hero-text" data-aos="fade-up">
+        <h1 class="hero-title hero-title-lg text-gradient">Yomna Khatab</h1>
+        <p class="hero-role">UI/UX Designer</p>
+        <p class="hero-intro">I create intuitive, user-centered digital experiences with clean interfaces and meaningful interactions.</p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-outline">
+            Contact Me <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://www.behance.net/yomnakhatab" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+          <a href="https://www.linkedin.com/in/yomna-khatab-b4a659294/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/yomnakhatab" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-aos="fade-left" data-aos-delay="100">
+        <div class="hero-photo-ring"></div>
+        <div class="hero-photo-glass">
+          <img src="images/pro.png" alt="Yomna Khatab">
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-cue" aria-label="Scroll down">
+      <span>Scroll</span>
+      <div class="scroll-cue-line"></div>
+    </a>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-content about-content-solo" data-aos="fade-up">
+        <i class="fa-solid fa-quote-left about-quote-mark" aria-hidden="true"></i>
+        <p class="section-eyebrow center">About Me</p>
+        <h2 class="section-title center">Designing with intention, <br>not just aesthetics.</h2>
+        <p class="about-lead">I'm a passionate UI/UX Designer focused on creating intuitive, user-centered digital experiences.</p>
+        <p class="about-text">I completed a Front End training program at ITI, where I gained practical experience in user research, wireframing, prototyping, and interface design, and a UI/UX Design training program at NTI, where I strengthened my skills in user-centered design and product thinking. I enjoy solving real problems through thoughtful design and continuously improving my skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION ================= -->
+  <section class="education" id="education">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="section-eyebrow center">Education</p>
+        <h2 class="section-title center">My Learning Journey</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div class="timeline-card">
+            <span class="timeline-tag">2023 — Present</span>
+            <h3>Faculty of Computers and Information (MET)</h3>
+            <p class="timeline-gpa"><strong>GPA: 3.5</strong> &middot; Expected graduation: 2027</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section class="skills" id="skills">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="section-eyebrow center">Skills</p>
+        <h2 class="section-title center">Tools &amp; Capabilities</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="0">
+          <i class="fa-brands fa-figma"></i>
+          <h4>Figma</h4>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="50">
+          <i class="fa-solid fa-diagram-project"></i>
+          <h4>Wireframing</h4>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="100">
+          <i class="fa-solid fa-cubes-stacked"></i>
+          <h4>Prototyping</h4>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="150">
+          <i class="fa-solid fa-magnifying-glass-chart"></i>
+          <h4>User Research</h4>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="200">
+          <i class="fa-solid fa-route"></i>
+          <h4>User Flow</h4>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="250">
+          <i class="fa-solid fa-mobile-screen"></i>
+          <h4>Responsive Design</h4>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="300">
+          <i class="fa-solid fa-shapes"></i>
+          <h4>Design Systems</h4>
+        </div>
+        <div class="skill-card" data-aos="fade-up" data-aos-delay="350">
+          <i class="fa-solid fa-table-cells"></i>
+          <h4>Auto Layout</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section class="projects" id="projects">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="section-eyebrow center">Projects</p>
+        <h2 class="section-title center">Selected Work</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card" data-aos="fade-up">
+          <div class="project-image">
+            <img src="images/ele.jpg" alt="ElectroHub electronics e-commerce website interface mockup">
+          </div>
+          <div class="project-body">
+            <h3>ElectroHub – Electronics E-Commerce</h3>
+            <p>Designed a modern electronics e-commerce website with a clean shopping experience, intuitive navigation, product filtering, and a streamlined checkout flow.</p>
+            <div class="project-tags">
+              <span>E-Commerce</span><span>UI/UX</span><span>Responsive</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://www.behance.net/gallery/253498711/ElectroHub-Electronics-E-Commerce-Website-UI-Design" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-image">
+            <img src="images/n.jpg" alt="Nabta plant care mobile app interface mockup">
+          </div>
+          <div class="project-body">
+            <h3>Nabta – Plant Care Mobile App</h3>
+            <p>Designed a user-friendly plant care mobile app that helps users monitor plant health, receive care reminders, and manage their green space with ease.</p>
+            <div class="project-tags">
+              <span>Mobile App</span><span>UI/UX</span><span>Figma</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://www.behance.net/gallery/253375315/Nabta-Enhancing-the-Plant-Care-Experience" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View Project</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-image">
+            <img src="images/fur.png" alt="Furniture shopping mobile app interface mockup">
+          </div>
+          <div class="project-body">
+            <h3>Furniture Shopping Mobile App</h3>
+            <p>Designed a modern furniture shopping Mobile App with a clean interface, intuitive product browsing, detailed product pages, and a smooth checkout experience.</p>
+            <div class="project-tags">
+              <span>Mobile App</span><span>Figma</span><span>UI/UX</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://www.behance.net/yomnakhatab" target="_blank" rel="noopener" class="btn btn-primary btn-sm">View Project</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="section-eyebrow center">Services</p>
+        <h2 class="section-title center">What I Can Do For You</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="service-icon"><i class="fa-solid fa-pen-nib"></i></div>
+          <h3>UI Design</h3>
+          <p>Designing clean, visually appealing interfaces with a strong focus on typography, color, and layout so every screen feels modern and on-brand.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="50">
+          <div class="service-icon"><i class="fa-solid fa-users"></i></div>
+          <h3>UX Design</h3>
+          <p>Researching user needs and behavior to map out clear user flows, reduce friction, and design experiences that feel intuitive from start to finish.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="service-icon"><i class="fa-solid fa-diagram-next"></i></div>
+          <h3>Wireframing &amp; Prototyping</h3>
+          <p>Turning ideas into low-fidelity wireframes and interactive, clickable prototypes so concepts can be tested and refined before development starts.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="service-icon"><i class="fa-solid fa-display"></i></div>
+          <h3>Responsive Web Design</h3>
+          <p>Designing layouts that adapt smoothly across desktop, tablet, and mobile, keeping the experience consistent and usable on every screen size.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="service-icon"><i class="fa-solid fa-layer-group"></i></div>
+          <h3>Design Systems</h3>
+          <p>Building reusable components, style guides, and design tokens that keep products consistent and make future design work faster and easier.</p>
+        </div>
+        <div class="service-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="service-icon"><i class="fa-solid fa-mobile-retro"></i></div>
+          <h3>Mobile App Design</h3>
+          <p>Designing modern, user-friendly mobile app interfaces with a focus on smooth navigation, accessibility, and a native-feeling experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACHIEVEMENTS ================= -->
+  <section class="achievements" id="achievements">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="section-eyebrow center">Achievements</p>
+        <h2 class="section-title center">Milestones So Far</h2>
+      </div>
+
+      <div class="achievements-grid">
+        <a href="https://www.linkedin.com/posts/yomna-khatab-b4a659294_hackathon-iti-innovation-ugcPost-7363319005081751553-eX1d/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEdJoCoB3xYDGrEQOUTOSvNVI3u-gu-sEuk" target="_blank" rel="noopener" class="achievement-card" data-aos="zoom-in" data-aos-delay="0">
+          <i class="fa-solid fa-trophy"></i>
+          <h4>Winner — ITI Summer Training 2025 Hackathon</h4>
+        </a>
+        <div class="achievement-card" data-aos="zoom-in" data-aos-delay="100">
+          <i class="fa-solid fa-award"></i>
+          <h4>Completed Front End Training at ITI</h4>
+        </div>
+        <div class="achievement-card" data-aos="zoom-in" data-aos-delay="150">
+          <i class="fa-solid fa-certificate"></i>
+          <h4>Completed UI/UX Design Training at NTI</h4>
+        </div>
+        <div class="achievement-card" data-aos="zoom-in" data-aos-delay="200">
+          <i class="fa-solid fa-briefcase"></i>
+          <h4>Designed Multiple UI Case Studies</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-head" data-aos="fade-up">
+        <p class="section-eyebrow center">Testimonials</p>
+        <h2 class="section-title center">Kind Words</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="0">
+          <i class="fa-solid fa-quote-left quote-icon"></i>
+          <p>"Yomna was one of the strongest trainees I've mentored in UX design. She truly understands user needs and translates them into functional, thoughtful designs — not just good visuals."</p>
+          <div class="testimonial-author">
+            <img src="images/m.png" alt="Portrait of Sarah Mitchell">
+            <div>
+              <h5>Eng. Abdelrhmaan Araby</h5>
+              <span>NTI Instructor</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+          <i class="fa-solid fa-quote-left quote-icon"></i>
+          <p>"I've worked with Yomna on several projects. She's always organized, detail-oriented, and communicates ideas clearly. She takes feedback really well too."</p>
+          <div class="testimonial-author">
+            <img src="images/w.png" alt="Portrait of Daniel Osei">
+            <div>
+              <h5>Basmala Mohamed</h5>
+              <span>UI/UX Designer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+          <i class="fa-solid fa-quote-left quote-icon"></i>
+          <p>"I've worked with Yomna on several projects. She's always organized, detail-oriented, and communicates ideas clearly. She takes feedback really well too, and always delivers great results."</p>
+          <div class="testimonial-author">
+            <img src="images/w.png" alt="Portrait of Laila Ahmed">
+            <div>
+              <h5>Sara Abdallah</h5>
+              <span>Founder, Cartify</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="contact-info" data-aos="fade-right">
+        <p class="section-eyebrow">Contact</p>
+        <h2 class="section-title">Let's create something<br> great together.</h2>
+        <p class="contact-lead">Have a project in mind or just want to say hello? My inbox is always open.</p>
+
+        <ul class="contact-list">
+          <li><i class="fa-solid fa-envelope"></i><a href="mailto:yomnareda520@gmail.com">yomnareda520@gmail.com</a></li>
+          <li><i class="fa-solid fa-phone"></i><a href="tel:+201097021069">010 97 021 069</a></li>
+          <li><i class="fa-brands fa-behance"></i><a href="https://www.behance.net/yomnakhatab" target="_blank" rel="noopener">behance.net/yomnakhatab</a></li>
+          <li><i class="fa-brands fa-linkedin-in"></i><a href="https://www.linkedin.com/in/yomna-khatab-b4a659294/" target="_blank" rel="noopener">linkedin.com/in/yomna-khatab</a></li>
+          <li><i class="fa-brands fa-github"></i><a href="https://github.com/yomnakhatab" target="_blank" rel="noopener">github.com/yomnakhatab</a></li>
+        </ul>
+      </div>
+
+      <form class="contact-form" data-aos="fade-left" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subject</label>
+          <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">
+          Send Message <i class="fa-solid fa-paper-plane"></i>
+        </button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="nav-logo">Yomna<span class="dot">.</span></a>
+      <p>Designing intuitive digital experiences, one interface at a time.</p>
+    </div>
+
+    <div class="footer-socials">
+      <a href="https://www.behance.net/yomnakhatab" target="_blank" rel="noopener" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+      <a href="https://www.linkedin.com/in/yomna-khatab-b4a659294/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="https://github.com/yomnakhatab" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Yomna Khatab. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+  <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
